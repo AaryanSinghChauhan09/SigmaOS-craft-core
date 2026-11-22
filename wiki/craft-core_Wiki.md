@@ -1,18 +1,18 @@
-# SigmaOS-SigmaOS-craft-core Component Wiki
+# SigmaOS-craft-core Component Wiki
 
 ## Overview
-SigmaOS-SigmaOS-craft-core provides Shared creative project manifests, path-safe asset metadata, and format plugin registry for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS-craft-core provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
 
 ## Principles
-- Single Responsibility
-- SigmaOS-craft-core Abstraction
-- Fail-Fast on SigmaOS-craft-core Initialization Errors
-- Deterministic SigmaOS-craft-core Setup
-- Clear Abstraction Over SigmaOS-craft-core APIs
-- Composition over Inheritance for SigmaOS-craft-core extensions
+- **Single Responsibility**: Each component has a single well-defined purpose
+- **SigmaOS-craft-core Abstraction**: Clear abstraction over the component's APIs and functionality
+- **Fail-Fast on SigmaOS-craft-core Initialization Errors**: Fail-fast principle for initialization errors
+- **Deterministic SigmaOS-craft-core Setup**: Deterministic initialization and configuration
+- **Clear Abstraction Over SigmaOS-craft-core APIs**: Well-defined, clear APIs
+- **Composition over Inheritance for SigmaOS-craft-core extensions**: Use composition patterns for extensions
 
 ## Architecture
-SigmaOS-SigmaOS-craft-core follows a SigmaOS-craft-core pattern:
+SigmaOS-craft-core follows a SigmaOS-craft-core pattern:
 - **SigmaOS-craft-core Core**: Provides SigmaOS-craft-core support, SigmaOS-craft-core management, and SigmaOS-craft-core tracking
 - **Management**: Supports SigmaOS-craft-core management, SigmaOS-craft-core configuration, and SigmaOS-craft-core lifecycle
 - **Tracking**: Supports SigmaOS-craft-core status, SigmaOS-craft-core tracking, and SigmaOS-craft-core lifecycle
@@ -20,10 +20,10 @@ SigmaOS-SigmaOS-craft-core follows a SigmaOS-craft-core pattern:
 
 ## API
 The component provides the following public APIs:
--  - Manage a SigmaOS-craft-core by given configuration
--  - Register a SigmaOS-craft-core by given name
--  - Get SigmaOS-craft-core status and SigmaOS-craft-core availability
--  - Track SigmaOS-craft-core management and SigmaOS-craft-core tracking
+- Manage a SigmaOS-craft-core by given configuration
+- Register a SigmaOS-craft-core by given name
+- Get SigmaOS-craft-core status and SigmaOS-craft-core availability
+- Track SigmaOS-craft-core management and SigmaOS-craft-core tracking
 - Error types for SigmaOS-craft-core failure scenarios or unsupported SigmaOS-craft-core types
 
 ## Test Structure (Arrange-Act-ASSERT)
@@ -32,11 +32,8 @@ All tests follow the AAA pattern:
 2. **Act**: Execute the code under test (SigmaOS-craft-core init, SigmaOS-craft-core management)
 3. **Assert**: Verify the expected SigmaOS-craft-core results
 
-Example:
-
-
 ## Development
-- Follows Rust best practices with 
+- Follows best practices with clear abstraction boundaries
 - SigmaOS-craft-core initialization is best-effort; gracefully degrades on unsupported configurations
 - Comprehensive error types for all SigmaOS-craft-core failure scenarios
 - Unit tests provided for SigmaOS-craft-core management and configuration

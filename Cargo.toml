@@ -3,7 +3,7 @@ name = "sigmaos_craft_core"
 version = "0.1.0"
 edition = "2021"
 description = "Shared project metadata and format plugin contracts for SigmaOS Craft"
-license = "MIT OR Apache-2.0"
+license = "GPL-3.0-or-later"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-core"
 
 [lib]

@@ -168,7 +168,7 @@ fn validate_relative_path(path: &str) -> Result<(), ProjectError> {
         || path
             .split('/')
             .next()
-            .map_or(false, |part| part.contains(':'))
+            .is_some_and(|part| part.contains(':'))
     {
         return Err(ProjectError::UnsafeAssetPath(path.to_owned()));
     }

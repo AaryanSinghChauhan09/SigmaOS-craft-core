@@ -1,6 +1,6 @@
 ---
 name: sigmaos-craft-core-maintenance
-description: Maintain SigmaOS-craft-core (system): Shared creative project manifests, path-safe asset metadata, and format plugin registry
+description: "Maintain SigmaOS-craft-core (system): Shared creative project manifests, path-safe asset metadata, and format plugin registry"
 ---
 
 # SigmaOS-craft-core Maintenance & Parity Skill

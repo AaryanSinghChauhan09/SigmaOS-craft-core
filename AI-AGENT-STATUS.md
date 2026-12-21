@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-craft-core
 - **Description:** Shared creative project manifests, path-safe asset metadata, and format plugin registry
-- **Implementation:** Rust crate — 2 source file(s), ~546 LOC
+- **Implementation:** Rust — 2 source file(s), ~546 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs(readme): regenerate from component state + real CLI usage (2026-12-21)
+- **Last commit:** docs(readme): regenerate — Quick start + What's next sections (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status

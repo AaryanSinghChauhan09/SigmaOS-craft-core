@@ -2,7 +2,7 @@
 name = "sigmaos_craft_core"
 version = "0.1.0"
 edition = "2021"
-description = "Shared project metadata and format plugin contracts for SigmaOS Craft"
+description = "Shared creative project manifests, path-safe asset metadata, and format plugin registry"
 license = "GPL-3.0-or-later"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-core"
 

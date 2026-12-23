@@ -57,4 +57,4 @@ rather than hand-editing._
 
 ## Depends on
 
-- [SigmaOS-core](https://github.com/AaryanSinghChauhan09/SigmaOS-core) — declared dependency
+- [SigmaOS-core](https://github.com/AaryanSinghChauhan09/SigmaOS-core) — Boot, kernel boundary, init, ABI contracts, and base system

@@ -3,7 +3,7 @@
 - **Description:** Shared creative project manifests, path-safe asset metadata, and format plugin registry
 - **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~546 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Depends on:** `SigmaOS-core`
 
 ## Next milestone

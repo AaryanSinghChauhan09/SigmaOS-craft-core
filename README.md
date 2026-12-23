@@ -4,6 +4,7 @@
 - **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~546 non-empty LOC
 - **Tests:** none detected
+- **Depends on:** `SigmaOS-core`
 
 ## Next milestone
 
@@ -53,3 +54,7 @@ rather than hand-editing._
 - [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
 - [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
+
+## Depends on
+
+- [SigmaOS-core](https://github.com/AaryanSinghChauhan09/SigmaOS-core) — declared dependency
